@@ -1,0 +1,22 @@
+EV-Charging-Prediction/
+│
+├── datasets/
+│   ├── EV charging reports.csv
+│   ├── Local traffic distribution.csv
+│
+├── models/
+│   ├── model.pth
+│   ├── model4500.pth
+│
+├── notebooks/
+│   ├── EV_Charging_Prediction.ipynb
+│
+├── src/
+│   ├── data_preprocessing.py
+│   ├── train_linear_regression.py
+│   ├── train_neural_network.py
+│   ├── evaluate_models.py
+│
+├── README.md
+└── requirements.txt
+
